@@ -1,0 +1,65 @@
+MESSAGE 1
+- Tool used: Claude
+- Original prompt: write me an email for my boss
+- Result: Claude didn't write an email. It asked what the email was about,
+  my boss's name, the main point and the tone, because the prompt had
+  no context.
+- Improved prompt: I'm a project manager at Lumio, a 40-person company
+  that makes lamps. Lumio is moving its headquarters from Light City
+  (Ursa Minor Beta) to the planet Magrathea, and I've decided to move
+  with the company in 5 weeks, with my partner and our 2 children
+  (9 and 6). Write an email to my manager, Marek, asking him how the
+  move will work: the exact date and time of the move, what each
+  employee needs to prepare, and what the company covers (travel,
+  moving costs, temporary housing, help for the family). Tone:
+  professional but friendly. Keep it short (under 150 words), include
+  a subject line, and sign it with my first name, Omar.
+- Result: Claude wrote a short, ready-to-send email to Marek asking for
+  the move date and time, what to prepare and what the company covers
+  (travel, moving costs, housing, family support such as schools), in
+  a friendly professional tone, with no blanks to fill in.
+- What made the difference: Giving the context (my role, the move, my
+  family), a clear goal (the three questions to ask) and constraints
+  (tone, length, signature) let the AI write a specific email instead
+  of asking questions.
+
+
+MESSAGE 2
+- Tool used: Claude
+- Original prompt: dinner idea
+- Result: Claude suggested one generic recipe (lemon-garlic chicken,
+  45 min) plus a few alternatives, not adapted to my family size, kids
+  or time constraints, and asked for more details.
+- Improved prompt: I'm hosting a movie night at home for 4 people: me
+  and 3 friends. Most of us love meat and chips. Suggest one dinner
+  idea that's easy to eat in front of the TV and ready in 45 minutes
+  maximum. Format: dish name, ingredient list with quantities for
+  4 people, then short numbered steps.
+- Result: Claude gave a complete recipe for smash burgers with loaded
+  cheesy fries for 4 people, with exact quantities, 6 numbered steps
+  with timings, a total time of about 40 minutes, and a tip to make
+  the burgers easy to eat on the couch.
+- What made the difference: Giving the context (movie night, 4 people,
+  our tastes), a time limit and a clear format made the AI produce one
+  complete, ready-to-cook recipe instead of a vague suggestion.
+
+
+MESSAGE 3
+- Tool used: Claude
+- Original prompt: explain pensions
+- Result: Claude gave a long, technical adult explanation (state,
+  workplace and personal pensions, DB vs DC, taxes, fees) with
+  real-world country examples, far too complex for a child.
+- Improved prompt: My 9-year-old child is asking me why their
+  grandmother doesn't work any more. Explain what a pension is in a
+  way I can say out loud to a 9-year-old: simple words, no jargon,
+  maximum 5 short sentences, with one everyday comparison a child
+  understands. Warm, reassuring tone.
+- Result: Claude gave a 5-sentence, child-friendly explanation
+  comparing a pension to a piggy bank Grandma filled while working,
+  which now pays her every month, ending warmly with her having more
+  time to spend with the child.
+- What made the difference: Saying who the explanation was for
+  (a 9-year-old), why they were asking, and setting limits on length,
+  vocabulary and tone turned a technical lecture into something I
+  could say directly to my child.

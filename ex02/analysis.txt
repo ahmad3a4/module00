@@ -1,0 +1,47 @@
+1. NOTICE PERIOD IN THE LEASE
+Article 6.1 of the lease sets a notice period of THREE (3) MONTHS. It does
+not mention any case where the notice period is shorter.
+
+2. REDUCED NOTICE PERIOD
+- Possible: yes
+- Reason(s):
+  a) My home is in Light City (Ursa Minor Beta). Light City is on the
+     appendix list of high-demand rental areas.
+  b) My employer, Lumio, is relocating me to Magrathea.
+  Either reason is enough on its own. Because the Housing Code is mandatory
+  and no contract may depart from it to the tenant's detriment, it overrides
+  the 3 months in lease Article 6.1.
+  Conditions: the notice letter must state the reason (I give both) and
+  include proof when it is sent, for example a letter from Lumio confirming
+  the relocation. Otherwise the 3-month period applies.
+- Article(s) of the Housing Code: L-213 (1° and 2°, plus the Appendix),
+  L-210 (mandatory provisions), L-212
+
+3. EARLIEST DEPARTURE
+- Letter sent: today
+- Estimated receipt by the landlord: in about 2-3 days by recorded delivery.
+  This is an assumption, because neither document gives delivery times.
+  Hand delivery against a signed receipt would make it 0 days.
+- Earliest possible departure: in about 1 month + 3 days (about 4.5 weeks)
+- Compatible with the move in 5 weeks: yes
+- Explanation: Under L-214, the notice period starts on the day the landlord
+  RECEIVES the letter, not the day it is sent. A 1-month period starting
+  about 3 days from now ends at about 34 days, which is just inside 5 weeks
+  (35 days). The margin is small, so the letter must be sent today, using
+  one of the allowed methods (L-214 / lease 6.1): recorded delivery with
+  acknowledgement of receipt, bailiff's notice, or hand delivery against a
+  signed receipt. Hand delivery today would start the notice period today
+  and give a safer margin. Under L-215, rent and charges (EUR 2,050/month)
+  are owed only until the notice period ends. If a new tenant moves in
+  earlier with the landlord's agreement, rent stops from then.
+
+4. FORBIDDEN CLAUSES
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+|------------------------|--------------|--------------------------------------|
+| Article 4.1 | Rent must be paid only by direct debit | L-220 a) |
+| Article 4.2 | 10% of the rent as a penalty per week of delay | L-220 b) |
+| Article 7.5 | Any pet whatsoever is strictly forbidden | L-220 c) (only dangerous species, e.g. the Ravenous Bugblatter Beast of Traal, may be banned) |
+| Article 7.3 | Insurance only with VOGON INSURANCE, the landlord's partner | L-220 d) |
+
+These clauses are "deemed unwritten": they have no effect, and the rest of
+the lease still applies (L-220, last paragraph).
